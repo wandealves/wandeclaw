@@ -71,7 +71,7 @@ export class Config {
     // EC-03 (agent-loop): sem MAX_ITERATIONS válido, o fallback é 5.
     this.maxIterations = Config.positiveInt(env.MAX_ITERATIONS, 5);
     this.memoryWindowSize = Config.positiveInt(env.MEMORY_WINDOW_SIZE, 20);
-    this.dbPath = path.resolve(env.DB_PATH || './data/sandecoclaw.db');
+    this.dbPath = path.resolve(env.DB_PATH || './data/wandecoclaw.db');
     this.tmpDir = path.resolve(env.TMP_DIR || './tmp');
     this.skillsDir = path.resolve(env.SKILLS_DIR || './.agents/skills');
     this.workspaceDir = path.resolve(env.WORKSPACE_DIR || './workspace');
